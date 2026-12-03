@@ -34,3 +34,5 @@ Weather tool you can add using administration interface Design -> Toolbar manage
 Or you can create and embed content objects of class `weather` in an XML attribute.
 The template `extension/weather/design/standard/override/templates/embed/weather.tpl`
 will be used to render the object.
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
